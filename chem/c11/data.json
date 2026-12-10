@@ -1,0 +1,44 @@
+{
+  "hydrocarbons": [
+    {
+      "id": "hexane",
+      "name": "Hexane",
+      "type": "Alkane",
+      "state": "Liquid",
+      "formula": "C6H14",
+      "structuralFormula": "CH3-CH2-CH2-CH2-CH2-CH3",
+      "bonds": "Single C-C bonds only",
+      "saturated": true,
+      "bromineWaterTest": {
+        "initialColor": "Orange",
+        "resultWithoutUV": "Orange (No reaction)",
+        "resultWithUV": "Colorless (Substitution reaction)",
+        "equation": "C6H14 + Br2 → C6H13Br + HBr (requires UV)",
+        "explanation": "Alkanes are saturated hydrocarbons. They are generally unreactive and do not react with bromine water in the dark. In the presence of UV light, they undergo a slow substitution reaction."
+      }
+    },
+    {
+      "id": "hexene",
+      "name": "Hex-1-ene",
+      "type": "Alkene",
+      "state": "Liquid",
+      "formula": "C6H12",
+      "structuralFormula": "CH2=CH-CH2-CH2-CH2-CH3",
+      "bonds": "Contains one double C=C bond",
+      "saturated": false,
+      "bromineWaterTest": {
+        "initialColor": "Orange",
+        "resultWithoutUV": "Colorless (Addition reaction)",
+        "resultWithUV": "Colorless (Addition reaction)",
+        "equation": "C6H12 + Br2 → C6H12Br2",
+        "explanation": "Alkenes are unsaturated hydrocarbons. The double bond easily breaks to accommodate new atoms. They undergo a rapid addition reaction with bromine water at room temperature."
+      }
+    }
+  ],
+  "experiment_info": {
+    "title": "Bromine Water Test",
+    "description": "A chemical test used to distinguish between saturated alkanes and unsaturated alkenes based on their reactivity.",
+    "reagent": "Bromine Water (Br2)",
+    "reagentColor": "Orange"
+  }
+}

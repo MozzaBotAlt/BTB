@@ -1,65 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LVM: JS Not Enabled</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="shortcut icon" href="./multimedia/image/images.webp" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0b1425">
+  <title>Page not found | Labsim Von MozzaBot</title>
+  <link rel="icon" href="/multimedia/image/images.webp" type="image/webp">
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    .error-page {
+      display: grid;
+      min-height: 48vh;
+      place-items: center;
+    }
+
+    .error-card {
+      width: min(760px, 100%);
+      padding: clamp(28px, 6vw, 64px);
+      border: 1px solid rgba(179, 199, 242, 0.16);
+      border-radius: 24px;
+      background: linear-gradient(145deg, rgba(22, 39, 67, 0.96), rgba(13, 25, 45, 0.98));
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.24);
+    }
+
+    .error-code {
+      margin: 0 0 16px;
+      color: #91b4ff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .error-card h1 {
+      margin: 0 0 18px;
+      color: #f3f6ff;
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      letter-spacing: -0.065em;
+      line-height: 1.02;
+    }
+
+    .error-card > p {
+      max-width: 560px;
+      margin-bottom: 28px;
+      color: #b8c5dc;
+      font-size: 1.05rem;
+    }
+
+    .error-path {
+      display: block;
+      max-width: 100%;
+      margin: 0 0 28px;
+      padding: 12px 14px;
+      overflow-wrap: anywhere;
+      border: 1px solid rgba(179, 199, 242, 0.12);
+      border-radius: 10px;
+      background: rgba(5, 12, 24, 0.58);
+      color: #91b4ff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88rem;
+    }
+
+    .error-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 22px;
+    }
+
+    .error-home {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      padding: 0 18px;
+      border: 1px solid #91b4ff;
+      border-radius: 4px;
+      background: #91b4ff;
+      color: #0b1425;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .error-home:hover {
+      background: #b2caff;
+      color: #0b1425;
+      text-decoration: none;
+    }
+
+    .error-contact {
+      color: #d3ddf2;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .error-home:focus-visible,
+    .error-contact:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 4px;
+    }
+  </style>
 </head>
 <body>
-    <header class="site-header">
-      <div class="header-inner">
-        <div class="header-brand">
-          <a href="/index.html" class="brand-logo">
-            <span class="brand-mark"><img src="/multimedia/image/images.webp" alt="" srcset=""></span>
-            <div>
-              <h1>Labsim Von MozzaBot</h1>
-              <p class="tagline">Javascript not enabled!</p>
-            </div>
-          </a>
-        </div>
-
-        <nav class="site-nav" aria-label="Primary navigation">
-          <a class="nav-link" href="./About/index.html">About</a>
-          <a class="nav-link" href="./labsim/index.html">Labsim</a>
-          <a class="nav-link" href="./help/index.html">Help</a>
-          <a class="nav-link" href="./contact/index.html">Contact</a>
-        </nav>
-      </div>
-    </header>
-
-    <div class="container">
-        <h2>Error</h2>
-        <div class="card">
-            <p>Please enable Javascript to get the best experience</p>
-            <button class="btn" href="./index.html"></button>
-        </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand-logo" aria-label="Labsim Von MozzaBot home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>
+          <strong class="error-brand-name">Labsim Von MozzaBot</strong>
+          <span class="tagline">Interactive science learning</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="./labsim/index.html">Labs</a>
+        <a class="nav-link" href="./help/index.html">Help</a>
+        <a class="nav-link" href="./contact/index.html">Contact</a>
+      </nav>
     </div>
+  </header>
 
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <div class="footer-col">
-          <h3>About Labsim</h3>
-          <p>Interactive simulations designed for KSSM and IGCSE learners. Built to help students master science concepts with visual experiments.</p>
-        </div>
-        <div class="footer-col">
-          <h3>Quick links</h3>
-          <ul>
-            <li><a href="./About/index.html">About</a></li>
-            <li><a href="./labsim/index.html">Labsim</a></li>
-            <li><a href="./help/index.html">Help</a></li>
-            <li><a href="./contact/index.html">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h3>Project</h3>
-          <p>GNU GPL v3.0 licensed. Previous versions on <a href="http://github.com/MozzaBotAlt/LVM">GitHub</a>.</p>
-        </div>
+  <main class="container error-page">
+    <section class="error-card" aria-labelledby="error-title">
+      <p class="error-code">404 · Page not found</p>
+      <h1 id="error-title">Looks like this experiment has moved.</h1>
+      <p>The page you’re looking for isn’t here. Check the address, or head back to the learning studio and choose another lab.</p>
+      <code class="error-path" id="requestedPath"></code>
+      <div class="error-actions">
+        <a class="error-home" href="./index.html">Back to Labsim <span aria-hidden="true">→</span></a>
+        <a class="error-contact" href="./contact/index.html">Let us know if something’s broken</a>
       </div>
-      <div class="footer-bottom">
-        <p>© 2025 Labsim Von MozzaBot. Developed by Long Infinity.</p>
-      </div>
-    </footer>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("requestedPath").textContent = window.location.pathname;
+  </script>
+  <script src="/site-intro.js" defer></script>
 </body>
 </html>

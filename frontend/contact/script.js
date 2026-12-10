@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", function () {
     icons.forEach(icon => {
         icon.addEventListener('mouseenter', () => {
             icon.style.transition = 'transform 0.4s cubic-bezier(.68,-0.55,.27,1.55), color 0.3s';
-            icon.style.transform = 'scale(1.2) rotate(-10deg)';
+            icon.style.transform = 'scale(1.2) rotate(-15deg)';
             icon.style.color = '#00fff7';
         });
         icon.addEventListener('mouseleave', () => {

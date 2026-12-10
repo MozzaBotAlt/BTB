@@ -10,21 +10,20 @@
   --danger: #ef4444;
   --success: #10b981;
   --warning: #f59e0b;
-  --bg: #0f172a;
-  --surface: #111827;
-  --surface-light: #1f2937;
-  --text: #e2e8f0;
-  --muted: #94a3b8;
-  --border: rgba(255, 255, 255, 0.08);
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-light: #f8fafc;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: rgba(15, 23, 42, 0.08);
 }
 
 html,
 body {
   min-height: 100%;
+  height: 100%;
   font-family: Inter, system-ui, sans-serif;
-  background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 28%),
-    radial-gradient(circle at bottom right, rgba(16, 185, 129, 0.1), transparent 28%),
-    linear-gradient(135deg, #020617 0%, #0b1225 100%);
+  background: #ffffff;
   color: var(--text);
 }
 
@@ -89,7 +88,7 @@ button,
 .modal {
   position: fixed;
   inset: 0;
-  background: rgba(2, 6, 23, 0.92);
+  background: rgba(255, 255, 255, 0.95);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -103,11 +102,11 @@ button,
 
 .modal-content {
   width: min(560px, 100%);
-  background: rgba(15, 23, 42, 0.97);
-  border: 1px solid rgba(56, 189, 248, 0.12);
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 24px;
   padding: 32px;
-  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 28px 80px rgba(15, 23, 42, 0.12);
 }
 
 .modal-header {
@@ -176,10 +175,10 @@ button,
   gap: 18px;
   padding: 20px 24px;
   margin-bottom: 24px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border);
   border-radius: 24px;
-  background: rgba(15, 23, 42, 0.94);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.24);
+  background: var(--surface-light);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
 }
 
 .header-left,
@@ -212,11 +211,11 @@ button,
 
 .sidebar,
 .workspace {
-  background: rgba(15, 23, 42, 0.92);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #ffffff;
+  border: 1px solid var(--border);
   border-radius: 28px;
   padding: 24px;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
 }
 
 .section-title {
@@ -308,8 +307,8 @@ button,
   display: grid;
   gap: 16px;
   border-radius: 24px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #f8fafc;
+  border: 1px solid var(--border);
   padding: 18px;
 }
 
@@ -325,15 +324,16 @@ button,
   gap: 8px;
   padding: 14px;
   border-radius: 18px;
-  background: rgba(255, 255, 255, 0.06);
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
 }
 
 .reagent-bottle:hover:not(:disabled) {
-  background: rgba(255, 255, 255, 0.1);
+  background: #f1f5f9;
 }
 
 .reagent-bottle:disabled {
-  opacity: 0.4;
+  opacity: 0.6;
   cursor: not-allowed;
 }
 
@@ -431,8 +431,8 @@ button,
 .procedure-box,
 .notebook-section {
   border-radius: 24px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #f8fafc;
+  border: 1px solid var(--border);
   padding: 20px;
 }
 

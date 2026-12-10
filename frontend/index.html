@@ -2,7 +2,6 @@
 <html lang="en">
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
     <meta name="robots" content="index, follow">
     <meta name="description" content="Labsim Von MozzaBot, a site that gathers simulators for ease of learning and teaching. Curated specifically to the learning standards of KSSM syllabus and Cambridge IGCSE 2026 syllabus. Developed by Long Infiniti, Lithium Class for MozzaBot. ">
     <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
@@ -37,121 +36,100 @@
       </div>
     </header>
 
-    <main class="container" role="main">
-      <section class="cards" aria-label="Main navigation">
-        <article
-          class="card"
-          role="button"
-          tabindex="0"
-          onclick="location.href='./About/index.html'"
-          onkeypress="if(event.key==='Enter') location.href='./About/index.html'"
-        >
-          <i class="fa-solid fa-info-circle" aria-hidden="true"></i>
-          <h2>About Labsim</h2>
-          <p class="card-desc">Learn what Labsim offers and the people behind it!</p>
-          <button
-            class="btn"
-            onclick="window.location.href='./About/index.html'"
-          >
-            Learn more
-          </button>
-        </article>
-
-        <article
-          class="card"
-          role="button"
-          tabindex="0"
-          onclick="location.href='./labsim/index.html'"
-          onkeypress="if(event.key==='Enter') location.href='./labsim/index.html'"
-        >
-          <i class="fa-solid fa-flask" aria-hidden="true"></i>
-          <h2>Labsim Menu</h2>
-          <p class="card-desc">Labsim topic selector</p>
-          <button
-            class="btn"
-            onclick="window.location.href='./labsim/index.html'"
-          >
-            TO THE LABS AND BEYOND!
-          </button>
-        </article>
-
-        <article
-          class="card"
-          role="button"
-          tabindex="0"
-          onclick="location.href='./help/index.html'"
-          onkeypress="if(event.key==='Enter') location.href='./help/index.html'"
-        >
-          <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
-          <h2>Resources & Help</h2>
-          <p class="card-desc">Guides, videos and troubleshooting.</p>
-          <button
-            class="btn"
-            onclick="window.location.href='./help/index.html'"
-          >
-            Press for Help!
-          </button>
-        </article>
-
-        <article
-          class="card"
-          role="button"
-          tabindex="0"
-          onclick="location.href='./contact/index.html'"
-          onkeypress="if(event.key==='Enter') location.href='./contact/index.html'"
-        >
-          <i class="fa-solid fa-address-card" aria-hidden="true"></i>
-          <h2>Contact</h2>
-          <p class="card-desc">Questions, bugs or feedback? Reach out.</p>
-          <button
-            class="btn"
-            onclick="window.location.href='./contact/index.html'"
-          >
-            Contact us!
-          </button>
-        </article>
+    <main class="container home-content" role="main">
+      <section class="home-section-heading" aria-labelledby="destinations-title">
+        <div>
+          <p class="section-kicker">Your learning studio</p>
+          <h2 id="destinations-title">Pick a place to begin.</h2>
+        </div>
+        <p>From interactive experiments to practical guides, find the right next step for your science learning.</p>
       </section>
 
-      <!-- Review -->
-      <div class="scroll-panel">
-        <h2 style="align-self:center; font-weight:bold;">Overall Rating by User Feedback</h2>
-          <div class="average-rating" style="align-self: center;">
+      <section class="cards" aria-label="Explore Labsim">
+        <a class="card home-card" href="./labsim/index.html">
+          <span class="home-card-icon"><i class="fa-solid fa-flask" aria-hidden="true"></i></span>
+          <span class="home-card-content">
+            <span class="home-card-kicker">Explore the labs</span>
+            <span class="home-card-title">Choose a subject</span>
+            <span class="card-desc">Run interactive Biology, Chemistry, and Physics simulations.</span>
+            <span class="home-card-link">Browse simulations <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+
+        <a class="card home-card" href="./About/index.html">
+          <span class="home-card-icon"><i class="fa-solid fa-circle-info" aria-hidden="true"></i></span>
+          <span class="home-card-content">
+            <span class="home-card-kicker">The story behind it</span>
+            <span class="home-card-title">About Labsim</span>
+            <span class="card-desc">Meet the people and purpose behind this learning project.</span>
+            <span class="home-card-link">Get to know us <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+
+        <a class="card home-card" href="./help/index.html">
+          <span class="home-card-icon"><i class="fa-solid fa-circle-question" aria-hidden="true"></i></span>
+          <span class="home-card-content">
+            <span class="home-card-kicker">Find your way</span>
+            <span class="home-card-title">Help & resources</span>
+            <span class="card-desc">Browse video guides, instructions, and troubleshooting tips.</span>
+            <span class="home-card-link">Visit the help centre <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+
+        <a class="card home-card" href="./contact/index.html">
+          <span class="home-card-icon"><i class="fa-solid fa-message" aria-hidden="true"></i></span>
+          <span class="home-card-content">
+            <span class="home-card-kicker">We’re listening</span>
+            <span class="home-card-title">Share your thoughts</span>
+            <span class="card-desc">Send feedback, report a problem, or tell us what to build next.</span>
+            <span class="home-card-link">Get in touch <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+      </section>
+
+      <section class="scroll-panel home-reviews" aria-labelledby="reviews-title">
+        <div class="home-reviews-heading">
+          <div>
+            <p class="section-kicker">Learner feedback</p>
+            <h2 id="reviews-title">Made for curious minds.</h2>
+          </div>
+          <div class="average-rating" aria-label="Rated 4 out of 5">
             <span class="rating-text">4.0</span>
-            <div class="review-stars">
-              <span class="star filled">&#9733;</span>
-              <span class="star filled">&#9733;</span>
-              <span class="star filled">&#9733;</span>
-              <span class="star filled">&#9733;</span>
-              <span class="star unfilled">&#9734;</span>
+            <span class="review-stars" aria-hidden="true">
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star unfilled">☆</span>
+            </span>
           </div>
-          </div><br>
-          <h2 style="align-self: center;">What the students say.</h2>
-          <div class="scroll-ticker">
-            <article class="scroll-card">
-              <h3>Noah</h3>
-              <p><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span></p>
-              <p>I WOULD SAY THAT THIS PROJECT HELPS ME A LOT ESPECIALLY FOR IGCSE TOPICS AND THE DEVELOPERS ARE VERY HANDSOME.</p>
-            </article>
-            <article class="scroll-card">
-              <h3>Maryam</h3>
-              <p><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star"></span></p>
-              <p>overall great for student to study</p>
-            </article>
-            <article class="scroll-card">
-              <h3>Zyan</h3>
-              <p><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span></p>
-              <p>Very good labsim, helps students simulate textbook experiments very effectively!</p>
-            </article>
-            <article class="scroll-card">
-              <h3>Ameera</h3>
-              <p><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span></p>
-              <p>Very easy to acces compared to other ones</p>
-            </article>
-          </div>
-      </div>
+        </div>
+        <div class="scroll-ticker" aria-label="What students say">
+          <article class="scroll-card">
+            <h3>Noah</h3>
+            <p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <p>This project helps me a lot, especially with IGCSE topics.</p>
+          </article>
+          <article class="scroll-card">
+            <h3>Maryam</h3>
+            <p class="review-stars" aria-label="4 out of 5 stars">★★★★☆</p>
+            <p>Overall, great for students to study.</p>
+          </article>
+          <article class="scroll-card">
+            <h3>Zyan</h3>
+            <p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <p>Very good lab simulations that make textbook experiments easier to understand.</p>
+          </article>
+          <article class="scroll-card">
+            <h3>Ameera</h3>
+            <p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p>
+            <p>Very easy to access compared to other tools.</p>
+          </article>
+        </div>
+      </section>
 
       <div class="meta-row">
-        <p>Server time: <span class="date" id="date" aria-live="polite">Loading date...</span></p>
+        <p>Server time <span class="date" id="date" aria-live="polite">Loading date...</span></p>
       </div>
     </main>
 
@@ -181,6 +159,7 @@
     </footer>
     
     <script src="script.js" defer></script>
+    <script src="/site-intro.js" defer></script>
     <noscript><meta http-equiv="refresh" content="0;url=error.html"></noscript>
   </body>
 </html>

@@ -48,6 +48,12 @@
             object-fit: cover;
             border-radius: 10px;
         }
+        .card-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;
+        }
     </style>
 </head>
 <body>
@@ -85,6 +91,7 @@
         <h2>To LabSim</h2>
         <p class="card-desc">Home</p>
         <button class="btn" onclick="window.location.href='../index.html'">Home</button>
+        <button class="btn" onclick="window.location.href='./data/index.html'">Data</button>
         </article>
 
         <article
@@ -97,12 +104,20 @@
             <i class="fa-regular fa-image" aria-hidden="true"></i>
             <h2>Archive</h2>
             <p class="card-desc">Labsim's BTS.</p>
-            <button
-            class="btn"
-            onclick="window.location.href='./gallery/index.html'"
-            >
-            Archive
-            </button>
+            <div class="card-actions">
+              <button
+                class="btn"
+                onclick="event.stopPropagation(); window.location.href='./gallery/index.html'"
+              >
+                Archive
+              </button>
+              <button
+                class="btn"
+                onclick="event.stopPropagation(); window.location.href='./data/index.html'"
+              >
+                Data
+              </button>
+            </div>
         </article>
 
         <article class="card" role="article" tabindex="0" >
@@ -204,10 +219,10 @@
         <div class="footer-col">
           <h3>Quick links</h3>
           <ul>
-            <li><a href="./About/index.html">About</a></li>
-            <li><a href="./labsim/index.html">Labsim</a></li>
-            <li><a href="./help/index.html">Help</a></li>
-            <li><a href="./contact/index.html">Contact</a></li>
+            <li><a href="/About/index.html">About</a></li>
+            <li><a href="/labsim/index.html">Labsim</a></li>
+            <li><a href="/help/index.html">Help</a></li>
+            <li><a href="/contact/index.html">Contact</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -219,5 +234,6 @@
         <p>© 2025 Labsim Von MozzaBot. Developed by Long Infinity.</p>
       </div>
     </footer>
+<script src="/site-intro.js" defer></script>
 </body>
 </html>
