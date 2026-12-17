@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-subject="Biology">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -372,6 +372,11 @@
 <link rel="shortcut icon" href="/image/images.webp" type="image/x-icon">
 <title>Blood Circulation Simulator</title>
 
+    <link rel="stylesheet" href="/premium-polish.css">
+  <meta name="theme-color" content="#0b1c29">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/lab-experience.css">
+  <script src="/lab-experience.js" defer></script>
 </head>
 <body>
   <div id="welcomeModal" class="modal">
@@ -428,7 +433,7 @@
         <section class="panel">
           <h2 class="panel-title">Pulse Control</h2>
           <div class="pulse-controls">
-            <label class="range-label">
+            <label class="range-label" for="pulseSlider">
               Heart Rate
               <span id="pulseValue">72 bpm</span>
             </label>
@@ -547,3 +552,4 @@
 <script src="/intro.js" defer></script>
 </body>
 </html>
+

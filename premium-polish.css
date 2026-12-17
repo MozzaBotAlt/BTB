@@ -1,0 +1,121 @@
+﻿:root {
+  color-scheme: dark;
+  --premium-bg: #06070b;
+  --premium-surface: #10131b;
+  --premium-surface-strong: #171c27;
+  --premium-text: #f2f4f8;
+  --premium-muted: #a3acbb;
+  --premium-line: rgba(255, 255, 255, 0.12);
+  --premium-accent: #d90d1f;
+  --premium-accent-soft: rgba(217, 13, 31, 0.2);
+  --background: var(--premium-bg);
+  --bg: var(--premium-bg);
+  --paper: var(--premium-bg);
+  --surface: var(--premium-surface);
+  --panel: var(--premium-surface);
+  --panel-raised: var(--premium-surface-strong);
+  --text: var(--premium-text);
+  --foreground: var(--premium-text);
+  --ink: var(--premium-text);
+  --muted: var(--premium-muted);
+  --line: var(--premium-line);
+  --primary: var(--premium-accent);
+  --accent: var(--premium-accent);
+}
+
+html {
+  background: var(--premium-bg);
+}
+
+body {
+  background:
+    radial-gradient(1200px 720px at 90% -10%, rgba(217, 13, 31, 0.12), transparent 60%),
+    radial-gradient(800px 560px at -5% 30%, rgba(255, 255, 255, 0.06), transparent 58%),
+    var(--premium-bg);
+  color: var(--premium-text);
+  font-family: "Inter", "SF Pro Text", "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: -0.02em;
+}
+
+p {
+  color: #c5ccda;
+}
+
+a {
+  transition: color 180ms ease;
+}
+
+a:hover {
+  color: var(--premium-accent);
+}
+
+.site-header,
+.topbar,
+header[role="banner"] {
+  border-bottom-color: var(--premium-line) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.card,
+.panel,
+.subtle-panel,
+.feature-card,
+.artwork-card,
+.scroll-card,
+.hero-visual,
+.hero-art,
+.scanner-card,
+.settings-card,
+.summary-card,
+.main-card,
+.info-section,
+.studio-panel,
+.announcement-rail,
+.imam-panel,
+.prayer-bar {
+  border-color: var(--premium-line) !important;
+  border-radius: 16px;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.32);
+}
+
+button,
+.btn,
+.button,
+.button-primary,
+.btn-primary,
+.primary-button {
+  border-radius: 999px !important;
+  transition: transform 170ms ease, filter 170ms ease, box-shadow 170ms ease;
+}
+
+button:hover,
+.btn:hover,
+.button:hover,
+.button-primary:hover,
+.btn-primary:hover,
+.primary-button:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+}
+
+input,
+select,
+textarea {
+  border-color: var(--premium-line) !important;
+  border-radius: 10px;
+}
+
+::selection {
+  background: var(--premium-accent-soft);
+  color: var(--premium-text);
+}
+

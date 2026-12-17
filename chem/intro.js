@@ -82,7 +82,12 @@
     if (visibleHeader) {
       visibleHeader.insertAdjacentElement("afterend", intro);
     } else {
-      document.body.insertAdjacentElement("afterbegin", intro);
+      const navigation = document.querySelector(".lab-navigation");
+      if (navigation) {
+        navigation.insertAdjacentElement("afterend", intro);
+      } else {
+        document.body.insertAdjacentElement("afterbegin", intro);
+      }
     }
   }
 

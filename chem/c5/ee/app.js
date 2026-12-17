@@ -286,7 +286,7 @@ function init3DScene() {
     // Renderer
     renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
     renderer.setSize(width, height);
-    renderer.setPixelRatio(window.devicePixelRatio);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     
     // Lighting
     const ambientLight = new THREE.AmbientLight(0xffffff, 0.5);

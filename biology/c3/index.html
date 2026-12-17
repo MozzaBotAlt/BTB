@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-subject="Biology">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,11 @@
   <title>BTB: Osmosis Simulator</title>
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/premium-polish.css">
+  <meta name="theme-color" content="#0b1c29">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/lab-experience.css">
+  <script src="/lab-experience.js" defer></script>
 </head>
 <body>
   <div id="welcomeModal" class="modal">
@@ -49,7 +54,7 @@
             <h2>Apparatus Parameters</h2>
           </div>
           <div class="control-group">
-            <label class="control-label">Cell Type</label>
+            <span class="control-label">Cell Type</span>
             <div class="toggle-row">
               <button class="cell-type-btn active" data-type="animal">Animal</button>
               <button class="cell-type-btn" data-type="plant">Plant</button>
@@ -57,7 +62,7 @@
           </div>
 
           <div class="control-group">
-            <label class="control-label">Beaker Solute Concentration</label>
+            <label class="control-label" for="concentrationSlider">Beaker Solute Concentration</label>
             <div class="control-meta"><span id="concValue">1.0%</span></div>
             <input type="range" id="concentrationSlider" min="0.0" max="2.0" step="0.1" value="1.0">
             <div class="range-labels">
@@ -73,7 +78,7 @@
           </div>
 
           <div class="control-group">
-            <label class="control-label">Beaker Volume</label>
+            <label class="control-label" for="volumeSlider">Beaker Volume</label>
             <div class="control-meta"><span id="volumeValue">70 mL</span></div>
             <input type="range" id="volumeSlider" min="40" max="100" step="1" value="70">
           </div>
@@ -172,4 +177,6 @@
 <script src="/intro.js" defer></script>
 </body>
 </html>
+
+
 

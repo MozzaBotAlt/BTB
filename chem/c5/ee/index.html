@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-subject="Chemistry">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +8,11 @@
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="/style.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="/premium-polish.css">
+  <meta name="theme-color" content="#0b1c29">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/lab-experience.css">
+  <script src="/lab-experience.js" defer></script>
 </head>
 <body>
   <!-- Welcome Modal -->
@@ -114,7 +119,7 @@
                 
                 <div class="parameter-group">
                   <div class="parameter-label">
-                    <label>Initial Temperature</label>
+                    <label for="tempSlider">Initial Temperature</label>
                     <span class="temp-display" id="tempDisplay">25 °C</span>
                   </div>
                   <input 
@@ -201,3 +206,4 @@
 <script src="/intro.js" defer></script>
 </body>
 </html>
+

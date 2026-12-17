@@ -1,19 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-subject="Chemistry">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <link rel="stylesheet" href="/style.css">
-    <link rel="icon" href="/multimedia/image/images.webp" type="image/x-icon">
+    <link rel="icon" href="/image/images.webp" type="image/x-icon">
     <title>LVM: CHEMISTRY</title>
+    <link rel="stylesheet" href="/premium-polish.css">
+  <meta name="theme-color" content="#0b1c29">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/lab-experience.css">
+  <script src="/lab-experience.js" defer></script>
 </head>
-<body>
+<body class="lab-subject-home">
     <header class="site-header">
       <div class="header-inner">
         <div class="header-brand">
           <a href="/index.html" class="brand-logo">
-            <span class="brand-mark"><img src="/multimedia/image/images.webp" alt="" srcset=""></span>
+            <span class="brand-mark"><img src="/image/images.webp" alt="" srcset=""></span>
             <div>
               <h1>Labsim Von MozzaBot: CHEMISTRY</h1>
               <p class="tagline">IGCSE and KSSM <span style="font-weight:bold;">CHEMISTRY</span> lab simulator for teachers and students</p>
@@ -26,7 +31,7 @@
     <div class="container">
     <div class="box">
         <i style="margin: 10px 10px 10px;" class="fa-solid fa-house"></i>
-        <button style="margin: 10px 10px 10px;" class="btn" onclick="goToHome();">Home</button>
+        <a style="margin: 10px 10px 10px;" class="btn" href="https://lvm-psi.vercel.app/labsim/index.html">All subjects</a>
     </div>
     <div class="card">
         <h1>Labsim CHEMISTRY simulators</h1>
@@ -40,10 +45,10 @@
             </a>
 
             <!-- C13 -->
-            <a href="./c11/index.html" class="module-card">
+            <div class="module-card lab-unavailable">
             <div class="module-title">Organic Chemistry</div>
-            <div class="module-desc">Simulators about tests on saturated and unsaturated hydrocarbons.</div>
-            </a>
+            <div class="module-desc">Tests on saturated and unsaturated hydrocarbons. Coming soon.</div>
+            </div>
 
             <!-- C13 -->
             <a href="./pte/index.html" class="module-card">
@@ -55,8 +60,6 @@
     </div>
 
     <hr>
-    <script src="script.js"></script>
-    <noscript><meta http-equiv="refresh" content="0; url=/error.html"/></noscript>
     
     <footer class="site-footer">
       <div class="footer-inner">
@@ -76,3 +79,4 @@
 <script src="/intro.js" defer></script>
 </body>
 </html>
+
